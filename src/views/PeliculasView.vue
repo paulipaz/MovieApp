@@ -1,9 +1,7 @@
 <template>
     <div class="container py-5">
-        <!-- Título principal con estilo suave -->
         <h1 class="text-center my-5 soft-title display-5">Películas</h1>
 
-        <!-- Formulario centrado y con ancho controlado -->
         <div class="row justify-content-center mb-5" v-if="isAdmin">
             <div class="col-lg-10">
                 <PeliculaForm 
@@ -15,7 +13,6 @@
             </div>
         </div>
 
-        <!-- Grid de Películas -->
         <div class="row justify-content-center">
             <div class="col-md-4 col-lg-3 mb-5" v-for="pelicula in peliculas" :key="pelicula.id">
                 <PeliculaCard 
@@ -24,7 +21,7 @@
                     @delete="removePelicula"
                 />
             </div>
-            <!-- Mensaje si no hay películas -->
+
             <div v-if="peliculas.length === 0" class="col-12 text-center py-5">
                 <p class="text-muted fs-4">No se encontraron películas disponibles.</p>
             </div>
@@ -53,7 +50,7 @@
     const generos = ref([])
 
     const store = useStore()
-    const isLogged = computed(() => !!store.state.user) // Corregido: .user en lugar de .use
+    const isLogged = computed(() => !!store.state.user) 
     const isAdmin = computed(() => store.state.rol === 'admin')
 
     const peliculaSeleccionada = ref(null)
@@ -94,7 +91,6 @@
 </script>
 
 <style scoped>
-/* Título principal con estilo suave y elegante */
 .soft-title {
     color: #f08cb4;
     font-weight: 800;
@@ -103,7 +99,6 @@
     text-shadow: 2px 2px 4px rgba(240, 140, 180, 0.1);
 }
 
-/* Espaciado adicional para el contenedor de las tarjetas */
 .container {
     max-width: 1200px;
 }

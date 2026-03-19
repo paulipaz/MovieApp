@@ -1,17 +1,14 @@
 <template>
     <div class="container py-5" v-if="pelicula">
-        <!-- Título responsivo y suave -->
         <h2 class="text-center mb-5 soft-title display-4">🍿 {{ pelicula.nombre }} 🍿</h2>
         
         <div class="row justify-content-center g-4">
-            <!-- Columna de la Imagen -->
             <div class="col-12 col-md-5 col-lg-4">
                 <div class="mydiv animate-soft-bg p-2 rounded-4 shadow-sm">
                     <img :src="pelicula.poster" :alt="pelicula.nombre" class="img-fluid rounded-4 w-100 shadow-sm">
                 </div>
             </div>
 
-            <!-- Columna de Información -->
             <div class="col-12 col-md-7 col-lg-6">
                 <div class="mydiv animate-soft-bg p-4 rounded-4 shadow-sm h-100">
                     <p class="fs-2 mb-4 text-soft-pink">
@@ -136,7 +133,6 @@
     box-shadow: 0 4px 12px rgba(240, 140, 180, 0.2);
 }
 
-/* Animación de fondo */
 .animate-soft-bg:before {
     content: '';
     position: absolute;
@@ -155,7 +151,6 @@
     100% { background-position: 0% 50%; }
 }
 
-/* Ajustes para móviles */
 @media (max-width: 768px) {
     .soft-title { font-size: 2rem; }
     .fs-2 { font-size: 1.5rem !important; }

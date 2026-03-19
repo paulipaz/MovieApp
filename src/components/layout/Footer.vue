@@ -1,5 +1,4 @@
 <template>
-    <!-- Usamos las mismas clases de estilo que la navbar -->
     <footer class="mydiv animate-soft-bg shadow-sm mt-5">
         <div class="container h-100 d-flex align-items-center justify-content-center">
             <div class="text-center py-4">
@@ -15,7 +14,6 @@
 <script setup></script>
 
 <style scoped>
-/* Contenedor Base (Igual al Navbar) */
 .mydiv {
     position: relative;
     background: linear-gradient(135deg, #fff0f6, #ffdeeb);
@@ -23,7 +21,6 @@
     z-index: 10;
 }
 
-/* Textos */
 .soft-text {
     color: #f08cb4;
     letter-spacing: 0.5px;
@@ -33,7 +30,6 @@
     color: #d63384;
 }
 
-/* --- ANIMACIÓN (Misma lógica que la Navbar) --- */
 .animate-soft-bg:before {
     content: '';
     position: absolute;
@@ -42,7 +38,7 @@
     background-size: 300%;
     z-index: -1;
     animation: SoftBGgradient 12s ease infinite;
-    opacity: 0.3; /* Un poco más sutil para el footer */
+    opacity: 0.3; 
 }
 
 @keyframes SoftBGgradient {
@@ -51,7 +47,6 @@
     100% { background-position: 0% 50%; }
 }
 
-/* Ajuste de altura */
 footer {
     min-height: 80px;
 }

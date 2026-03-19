@@ -2,10 +2,8 @@
     <div class="container py-5">
         <div class="row justify-content-center">
             <div class="col-md-5 col-lg-4">
-                <!-- Título suave fuera del contenedor -->
                 <h2 class="mb-5 text-center soft-title">Iniciar sesión</h2>
                 
-                <!-- Contenedor animado delicado -->
                 <div class="mydiv animate-soft-bg p-4 rounded-4 shadow-sm">
                     <form @submit.prevent="Iniciarsesión">
                         <div class="mb-3">
@@ -90,7 +88,6 @@
     color: #d63384 !important;
 }
 
-/* Inputs suaves */
 .soft-input {
     background: rgba(255, 255, 255, 0.8);
     border: 1px solid rgba(240, 140, 180, 0.3);
@@ -120,7 +117,6 @@
     box-shadow: 0 4px 12px rgba(240, 140, 180, 0.2);
 }
 
-/* Animación de borde sutil */
 .animate-soft-bg:before {
     content: '';
     position: absolute;

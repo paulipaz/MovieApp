@@ -1,7 +1,6 @@
 <template>
     <nav class="navbar navbar-expand-lg mydiv animate-soft-bg shadow-sm mb-5" data-bs-theme="light">
         <div class="container py-1">
-            <!-- Logo Circular y Título -->
             <router-link class="navbar-brand d-flex align-items-center" to="/peliculas">
                 <img src="@/assets/img/logo.png" alt="Logo" class="logo-img me-2 shadow-sm">
                 <span class="soft-title-nav fw-bold">Películas Favoritas</span>
@@ -12,14 +11,12 @@
             </button>
 
             <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
-                <!-- Enlaces Principales -->
                 <div class="navbar-nav mx-auto">
                     <router-link class="nav-link soft-link mx-2" to="/peliculas">Películas</router-link>
                     <router-link v-if="isAdmin" class="nav-link soft-link mx-2" to="/actors">Actores</router-link>
                     <router-link v-if="isAdmin" class="nav-link soft-link mx-2" to="/generos">Género</router-link>
                 </div>
 
-                <!-- Sesión de Usuario -->
                 <div class="navbar-nav ms-auto align-items-center">
                     <template v-if="!user">
                         <router-link to="/login" class="nav-link soft-link me-2">Login</router-link>
@@ -63,7 +60,6 @@
 </script>
 
 <style scoped>
-/* Contenedor Base con Gradiente Suave */
 .mydiv {
     position: relative;
     background: linear-gradient(135deg, #fff0f6, #ffdeeb);
@@ -71,7 +67,6 @@
     z-index: 10;
 }
 
-/* Estilo del Logo */
 .logo-img {
     width: 45px;
     height: 45px;
@@ -80,7 +75,6 @@
     border: 2px solid white;
 }
 
-/* Textos y Enlaces */
 .soft-title-nav {
     color: #d63384;
     letter-spacing: 0.5px;
@@ -100,7 +94,6 @@
     color: #d63384;
 }
 
-/* Botones */
 .btn-white-soft {
     background-color: white;
     color: #d63384;
@@ -123,7 +116,6 @@
     color: white;
 }
 
-/* --- ANIMACIÓN DEL MARGEN (Manteniendo tu lógica original pero suavizada) --- */
 .animate-soft-bg:before {
     content: '';
     position: absolute;
@@ -141,7 +133,6 @@
     100% { background-position: 0% 50%; }
 }
 
-/* Ajuste Responsivo */
 @media (max-width: 991px) {
     .navbar-collapse {
         background: white;

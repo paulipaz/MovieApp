@@ -1,9 +1,6 @@
 <template>
     <div class="container py-5">
-        <!-- Título más suave y elegante -->
         <h2 class="text-center mb-5 soft-title">🎭 Actores</h2>
-
-        <!-- Formulario centrado -->
         <div class="row justify-content-center mb-5">
             <div class="col-md-8 col-lg-6">
                 <ActorForm
@@ -12,8 +9,6 @@
                 />
             </div>
         </div>
-
-        <!-- Contenedor con fondo rosado claro y bordes delicados -->
         <div class="row justify-content-center">
             <div class="col-md-10 col-lg-8">
                 <div class="mydiv animate-soft-bg p-4 rounded-4 shadow-sm">
@@ -114,14 +109,12 @@
 </script>
 
 <style scoped>
-/* Título principal fuera del contenedor */
 .soft-title {
     color: #f08cb4;
     font-weight: 700;
     letter-spacing: 1px;
 }
 
-/* Contenedor principal con rosado más claro */
 .mydiv {
     position: relative;
     background: linear-gradient(135deg, #fff0f6, #ffdeeb);
@@ -135,7 +128,6 @@
     font-size: 1.25rem;
 }
 
-/* Estilos de tabla y textos */
 .text-soft-pink {
     color: #d63384 !important;
 }
@@ -161,7 +153,6 @@
     color: white;
 }
 
-/* Animación de borde más sutil y lenta */
 .animate-soft-bg:before {
     content: '';
     position: absolute;
@@ -183,7 +174,6 @@
     100% { background-position: 0% 50%; }
 }
 
-/* Brillo sutil de fondo */
 .animate-soft-bg:after {
     content: '';
     position: absolute;

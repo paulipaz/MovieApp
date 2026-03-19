@@ -2,7 +2,6 @@
     <div class="container py-5">
         <h2 class="my-5 text-center soft-title">Generos</h2>
         
-        <!-- Formulario centrado -->
         <div class="row justify-content-center mb-5">
             <div class="col-md-8 col-lg-6">
                 <GeneroForm 
@@ -12,7 +11,6 @@
             </div>
         </div>
         
-        <!-- Listado con estilo delicado -->
         <div class="row justify-content-center">
             <div class="col-md-10 col-lg-8">
                 <div class="mydiv animate-soft-bg p-4 rounded-4 shadow-sm">

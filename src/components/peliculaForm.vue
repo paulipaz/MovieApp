@@ -19,7 +19,6 @@
             </div>
             
             <div class="row">
-                <!-- Checkboxes para Actores -->
                 <div class="col-md-6 mb-3">
                     <label class="form-label fw-bold text-soft-pink">Actores</label>
                     <div class="checkbox-container soft-input p-3">
@@ -38,7 +37,6 @@
                     </div>
                 </div>
                 
-                <!-- Checkboxes para Géneros -->
                 <div class="col-md-6 mb-3">
                     <label class="form-label fw-bold text-soft-pink">Géneros</label>
                     <div class="checkbox-container soft-input p-3">
@@ -140,13 +138,11 @@
     color: #444;
 }
 
-/* Contenedor de checkboxes con scroll si hay muchos elementos */
 .checkbox-container {
     max-height: 200px;
     overflow-y: auto;
 }
 
-/* Estilo personalizado para el checkbox */
 .custom-check .form-check-input:checked {
     background-color: #f08cb4;
     border-color: #f08cb4;

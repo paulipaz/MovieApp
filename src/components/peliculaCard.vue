@@ -35,7 +35,6 @@
 </script>
 
 <style scoped>
-/* --- ESTILO DELICADO --- */
 .mydiv {
     position: relative;
     background: white;
@@ -61,7 +60,6 @@
     color: #f08cb4;
 }
 
-/* --- BOTONES PERSONALIZADOS --- */
 .btn-white-soft {
     background-color: white;
     color: #d63384;
@@ -89,13 +87,11 @@
     color: white;
 }
 
-/* --- IMAGEN --- */
 .card-img-top {
     height: 380px;
     object-fit: cover;
 }
 
-/* --- ANIMACIÓN DE BORDE SUAVE --- */
 .animate-soft-bg:before {
     content: '';
     position: absolute;

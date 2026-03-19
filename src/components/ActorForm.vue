@@ -1,5 +1,4 @@
 <template>
-    <!-- Contenedor con ancho máximo controlado y centrado para responsividad -->
     <div class="mydiv animate-soft-bg p-4 rounded-4 shadow-sm mb-5 mx-auto w-100" style="max-width: 500px;">
         <form @submit.prevent="submitForm">
             <h3 class="soft-subtitle mb-4 text-center">🎭 Registro de Actores</h3>
@@ -68,7 +67,6 @@
     color: #d63384 !important;
 }
 
-/* Estilo para los inputs suave y responsivo */
 .soft-input {
     background: rgba(255, 255, 255, 0.8);
     border: 1px solid rgba(240, 140, 180, 0.3);
@@ -97,7 +95,6 @@
     box-shadow: 0 4px 8px rgba(0,0,0,0.05);
 }
 
-/* Animación de borde delicada y responsiva */
 .animate-soft-bg:before {
     content: '';
     position: absolute;
@@ -119,7 +116,6 @@
     100% { background-position: 0% 50%; }
 }
 
-/* Ajustes para móviles */
 @media (max-width: 576px) {
     .mydiv {
         padding: 1.5rem !important;
